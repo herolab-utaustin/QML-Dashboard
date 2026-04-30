@@ -16,9 +16,13 @@ QtObject {
     property string mainColor: (theme === "green") ? "#00D1A9" : "#FEA601"
     property string inactiveColor: "#A8A8A8"
 
-    property string iconPath: "/assets/icons/"
-    property string imagePath: "/assets/images/"
-    property string meshPath: "/assets/mesh/"
+    // property string iconPath: "/assets/icons/"
+    // property string imagePath: "/assets/images/"
+    // property string meshPath: "/assets/mesh/"
+
+    property string iconPath: "qrc:/assets/icons/"
+    property string imagePath: "qrc:/assets/images/"
+    property string meshPath: "qrc:/assets/mesh/"
 
     function icon(name) {
         return Qt.resolvedUrl(iconPath + name + ".png");
@@ -49,11 +53,11 @@ QtObject {
     property string fontFamilyBold: quicksandBold.name
 
     property FontLoader quicksandBook: FontLoader {
-        source: "/assets/fonts/Quicksand_Book.otf"
+        source: "qrc:/assets/fonts/Quicksand_Book.otf"
     }
 
     property FontLoader quicksandBold: FontLoader {
-        source: "/assets/fonts/Quicksand_Bold.otf"
+        source: "qrc:/assets/fonts/Quicksand_Bold.otf"
     }
 
     function setGreenTheme() {

@@ -22,8 +22,8 @@ Item {
         ListElement { text: "Inbox" }
         ListElement { text: "Calendar" }
         ListElement { text: "Courses" }
-        ListElement { text: "Latest News" }
-        ListElement { text: "Web Radio" }
+        //ListElement { text: "Latest News" }
+        // ListElement { text: "Web Radio" }
     }
 
     ListView {
